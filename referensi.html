@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Pustaka & Tentang Penulis</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #fafbfc; color: #2c3e50; margin: 0; padding: 0; line-height: 1.7; }
+        
+        .burger-menu { position: fixed; top: 15px; left: 15px; background-color: #16a085; color: white; padding: 10px 14px; border-radius: 4px; cursor: pointer; font-weight: bold; z-index: 1000; box-shadow: 0 2px 8px rgba(0,0,0,0.15); font-size: 13px; }
+        .burger-menu:hover { background-color: #117a65; }
+        
+        .page-nav { position: fixed; top: 0; left: -280px; width: 250px; height: 100%; background: #2c3e50; color: #fff; padding: 65px 15px 20px 15px; box-shadow: 3px 0 15px rgba(0,0,0,0.2); transition: left 0.3s ease; z-index: 999; overflow-y: auto; box-sizing: border-box; }
+        .page-nav.active { left: 0; }
+        .page-nav a { display: block; color: #bdc3c7; padding: 10px 12px; text-decoration: none; font-size: 12px; border-bottom: 1px solid #34495e; }
+        .page-nav .nav-title { padding: 8px 10px; font-weight: bold; color: #16a085; background: #1a252f; margin-bottom: 8px; border-radius: 4px; font-size: 11px; text-transform: uppercase; }
+        .close-btn { position: absolute; top: 15px; right: 15px; background: transparent; border: none; color: #fff; font-size: 22px; cursor: pointer; }
+
+        .container { max-width: 820px; margin: 0 auto; padding: 70px 40px; background: #ffffff; min-height: 100vh; box-sizing: border-box; box-shadow: 0 0 20px rgba(0,0,0,0.02); }
+        h1.bab-header { font-size: 20pt; color: #2c3e50; border-bottom: 3px solid #16a085; padding-bottom: 15px; margin-bottom: 30px; text-transform: uppercase; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 15px; text-align: justify; font-size: 11pt; color: #34495e; }
+        p { text-align: justify; font-size: 11pt; color: #34495e; }
+    </style>
+    <script>
+        function toggleNav() {
+            var nav = document.getElementById('pageNav');
+            nav.classList.toggle('active');
+        }
+    </script>
+</head>
+<body>
+
+    <div class="burger-menu" onclick="toggleNav()">☰ MENU</div>
+    
+    <div class="page-nav" id="pageNav">
+        <button class="close-btn" onclick="toggleNav()">×</button>
+        <div class="nav-title">Referensi</div>
+        <a href="#pustaka" onclick="toggleNav()">Daftar Pustaka</a>
+        <a href="#penulis" onclick="toggleNav()">Tentang Penulis</a>
+    </div>
+
+    <div class="container">
+        <h1 class="bab-header" id="pustaka">DAFTAR PUSTAKA</h1>
+        <ul>
+            <li>Muslim bin al-Hajjaj al-Naisaburi, <i>Shahih Muslim</i>, Kitab al-Iman, Bab Tahrim al-Kibr wa Bayanuhu.</li>
+            <li>Muhammad bin Isma’il al-Bukhari, <i>Shahih al-Bukhari</i>, Kitab al-Riqaq, Bab al-Ghinā Ghinā al-Nafs.</li>
+            <li>Muhammad bin Isma’il al-Bukhari, <i>Shahih al-Bukhari</i>, Kitab al-Riqaq, Bab al-Riya’ wa al-Sum’ah.</li>
+            <li>Abu Isa Muhammad bin Isa at-Tirmidzi, <i>Sunan al-Tirmidzi</i>, Kitab Thawab al-Qur’an.</li>
+            <li>Abu Dawud Sulaiman bin al-Asy’ats al-Sijistani, <i>Sunan Abi Dawud</i>, Kitab al-Adab.</li>
+        </ul>
+
+        <h1 class="bab-header" id="penulis" style="margin-top:50px;">TENTANG PENULIS</h1>
+        <p>E-book ini ditulis guna memberikan kontribusi ilmiah konstruktif berbasis komparasi tekstual-kontekstual hadis orisinal terhadap tren perilaku pamer gaya hidup kontemporer (flexing). Diharapkan menjadi referensi akademis andalan di lingkungan Program Studi Ilmu Al-Qur'an dan Tafsir serta komunitas pegiat literasi etika media sosial digital.</p>
+    </div>
+</body>
+</html>
